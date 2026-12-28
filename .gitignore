@@ -1,0 +1,7 @@
+*
+!.gitignore
+!README.md
+!jarvis.py
+!ui.html
+!setup.bat
+!start.bat
